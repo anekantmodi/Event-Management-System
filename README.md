@@ -53,8 +53,6 @@ A production-ready full-stack application for managing technical events, product
 3. Start the development server:
    ```bash
    npm run dev
-   ```
-   (Runs on port 5173 by default)
 
 ## 🔐 Environment Variables (.env)
 
